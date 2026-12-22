@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+playwright-report/
+test-results/
+/*.pdf
+.paperneuron/
+paperneuron*.zip
+*.local
+.env
+.env.*
+!.env.example

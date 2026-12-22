@@ -1,0 +1,61 @@
+{
+  "name": "paperneuron",
+  "version": "0.1.5",
+  "description": "本地优先的论文精读工作台：摘录 PDF、撰写 Markdown 笔记，在二维和三维图谱中关联论文与公式。 | A local-first workspace for reading PDFs, taking Markdown notes and linking equations across papers in 2D and 3D.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "package:win": "tsc --noEmit && node scripts/package-windows.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node server.ts",
+    "start:configured": "node --env-file=.env.local server.ts",
+    "test": "node --test tests/*.test.ts",
+    "test:win": "node --test tests/windows.portable.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "fflate": "^0.8.2",
+    "katex": "^0.19.1",
+    "pdfjs-dist": "6.5.438",
+    "prismjs": "^1.30.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0",
+    "remark-parse": "^11.0.0",
+    "three": "~0.170.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0",
+    "yaml": "^2.8.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/hast": "^3.0.4",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^22.15.0",
+    "@types/prismjs": "^1.26.5",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "~0.170.0",
+    "@vitejs/plugin-react": "^5.1.4",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  },
+  "overrides": {
+    "katex": "$katex",
+    "three-mesh-bvh": "^0.8.3"
+  }
+}
