@@ -83,5 +83,3 @@ Run the following in PowerShell from your download directory. The result should 
 ```powershell
 (Get-FileHash -Algorithm SHA256 .\PaperNeuron-0.1.5-win-x64.zip).Hash
 ```
-
-`32919a870e6e17b56c67dbe747259211ac4722a413f9da330d16687c52dd794a`
